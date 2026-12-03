@@ -92,7 +92,7 @@ Local logging and analysis for urine and fluid records.  \
 
 Privacy-first local Apple Health export analysis for macOS.  \
 <!-- release-status:HealthAtlas:start -->
-**Status:** Beta [v1.6.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v1.6.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [Download DMG](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg) · [Download ZIP](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.zip) · [Checksums](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.0.0/HealthAtlas-2.0.0-macos.dmg.sha256)
+**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [Download DMG](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [Download ZIP](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip) · [Checksums](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256)
 <!-- release-status:HealthAtlas:end -->
 [GitHub](https://github.com/Schrotty74/HealthAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/healthatlas/)
 
