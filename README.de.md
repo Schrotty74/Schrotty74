@@ -129,6 +129,12 @@ Native macOS-Menüleisten-App für `nzblnk:`-Links, Kategorieauswahl und die Üb
 <!-- release-status:NZBPort:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/nzbport/)
 
+### NZBPort Downloader
+
+Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
+
+[GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
+
 ### Enigma-Plugins
 
 Sammlung von Enigma2-Plugins für ARM-Receiver.
