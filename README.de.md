@@ -133,6 +133,9 @@ Native macOS-Menüleisten-App für `nzblnk:`-Links, Kategorieauswahl und die Üb
 
 Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
 
+<!-- release-status:NZBPort-Downloader:start -->
+**Status:** Beta [v0.1.0-beta.3](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-beta.3) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/NZBPort-Downloader-0.1.0-beta.3-arm64.zip) · [Prüfsummen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.3/SHA256SUMS.txt)
+<!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
 
 ### Enigma-Plugins
