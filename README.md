@@ -138,6 +138,16 @@ Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly 
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
 
+### TunerAtlas
+
+macOS app for managing apps, plugins, files, and SSH sessions on LG webOS TVs and Enigma2 receivers. A fork of webOS Dev Manager.
+
+<!-- release-status:TunerAtlas:start -->
+**Status:** Final [v1.99.26](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.26) · [Download DMG](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg) · [Checksums](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/SHA256SUMS.txt)
+<!-- release-status:TunerAtlas:end -->
+
+[GitHub](https://github.com/Schrotty74/TunerAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/tuneratlas/)
+
 ### Enigma-Plugins
 
 Collection of Enigma2 plugins for ARM receivers.
