@@ -36,7 +36,7 @@ Enigma-Player für Mac.  \
 
 Lokale App-Sammlungen, Metadaten und Lizenzinformationen organisieren.  \
 <!-- release-status:AppAtlas:start -->
-**Status:** Beta [v1.2.2-beta.1](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.2-beta.1) · Final [v1.2.3](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.3) · [DMG herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip) · [Prüfsummen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256)
+**Status:** Beta [v1.2.2-beta.1](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.2-beta.1) · Final [v1.2.3](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.3) · [DMG herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip.sha256)
 <!-- release-status:AppAtlas:end -->
 [GitHub](https://github.com/Schrotty74/AppAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/appatlas/)
 
@@ -84,7 +84,7 @@ Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eis
 
 Lokale Protokollierung und Auswertung von Urin- und Flüssigkeitsdaten.  \
 <!-- release-status:UroBilanz:start -->
-**Status:** Beta [v1.7.4-beta.2](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4-beta.2) · Final [v1.7.4](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4) · [DMG herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip) · [Prüfsummen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256)
+**Status:** Beta [v1.7.4-beta.2](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4-beta.2) · Final [v1.7.4](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4) · [DMG herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip.sha256)
 <!-- release-status:UroBilanz:end -->
 [GitHub](https://github.com/Schrotty74/UroBilanz) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/urobilanz/)
 
@@ -92,7 +92,7 @@ Lokale Protokollierung und Auswertung von Urin- und Flüssigkeitsdaten.  \
 
 Datenschutzorientierte lokale Auswertung von Apple-Health-Exporten unter macOS.  \
 <!-- release-status:HealthAtlas:start -->
-**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [DMG herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip) · [Prüfsummen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256)
+**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [DMG herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip.sha256)
 <!-- release-status:HealthAtlas:end -->
 [GitHub](https://github.com/Schrotty74/HealthAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/healthatlas/)
 
@@ -100,7 +100,7 @@ Datenschutzorientierte lokale Auswertung von Apple-Health-Exporten unter macOS. 
 
 Lokale, rein lesende Apple-Silicon-Temperaturüberwachung für CPU, GPU, interne SSD und erkannte externe SSDs über die macOS-Menüleiste.<br>
 <!-- release-status:ThermalAtlas:start -->
-**Status:** Beta [v1.2.0-beta.7](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.2.0-beta.7) · Final [v1.3.0](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.3.0) · [DMG herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip) · [Prüfsummen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256)
+**Status:** Beta [v1.2.0-beta.7](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.2.0-beta.7) · Final [v1.3.0](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.3.0) · [DMG herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip.sha256)
 <!-- release-status:ThermalAtlas:end -->
 [GitHub](https://github.com/Schrotty74/ThermalAtlas) · [Releases](https://github.com/Schrotty74/ThermalAtlas/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/thermalatlas/)
 
