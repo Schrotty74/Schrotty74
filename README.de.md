@@ -28,7 +28,7 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 
 Enigma-Player für Mac.  \
 <!-- release-status:e2Atlas:start -->
-**Status:** Beta [v0.5.0-beta](https://github.com/Schrotty74/e2Atlas/releases/tag/v0.5.0-beta) · Final [v1.0.0-final](https://github.com/Schrotty74/e2Atlas/releases/tag/v1.0.0-final) · [DMG herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.zip) · [Prüfsummen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/SHA256SUMS)
+**Status:** Beta [v0.5.0-beta](https://github.com/Schrotty74/e2Atlas/releases/tag/v0.5.0-beta) · Final [v1.0.0-final](https://github.com/Schrotty74/e2Atlas/releases/tag/v1.0.0-final) · [DMG herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.zip)
 <!-- release-status:e2Atlas:end -->
 [GitHub](https://github.com/Schrotty74/e2Atlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/e2atlas)
 
@@ -36,7 +36,7 @@ Enigma-Player für Mac.  \
 
 Lokale App-Sammlungen, Metadaten und Lizenzinformationen organisieren.  \
 <!-- release-status:AppAtlas:start -->
-**Status:** Beta [v1.2.2-beta.1](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.2-beta.1) · Final [v1.2.3](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.3) · [DMG herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip.sha256)
+**Status:** Beta [v1.2.2-beta.1](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.2-beta.1) · Final [v1.2.3](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.3) · [DMG herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip)
 <!-- release-status:AppAtlas:end -->
 [GitHub](https://github.com/Schrotty74/AppAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/appatlas/)
 
@@ -44,7 +44,7 @@ Lokale App-Sammlungen, Metadaten und Lizenzinformationen organisieren.  \
 
 Lokale Dateien und Backups unter macOS indizieren, vergleichen und verwalten.  \
 <!-- release-status:FileAtlas:start -->
-**Status:** Beta [v1.11.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.zip) · [Prüfsummen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/SHA256SUMS.txt)
+**Status:** Beta [v1.11.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.zip)
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/fileatlas/)
 
@@ -84,7 +84,7 @@ Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eis
 
 Lokale Protokollierung und Auswertung von Urin- und Flüssigkeitsdaten.  \
 <!-- release-status:UroBilanz:start -->
-**Status:** Beta [v1.7.4-beta.2](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4-beta.2) · Final [v1.7.4](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4) · [DMG herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip.sha256)
+**Status:** Beta [v1.7.4-beta.2](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4-beta.2) · Final [v1.7.4](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4) · [DMG herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip)
 <!-- release-status:UroBilanz:end -->
 [GitHub](https://github.com/Schrotty74/UroBilanz) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/urobilanz/)
 
@@ -92,7 +92,7 @@ Lokale Protokollierung und Auswertung von Urin- und Flüssigkeitsdaten.  \
 
 Datenschutzorientierte lokale Auswertung von Apple-Health-Exporten unter macOS.  \
 <!-- release-status:HealthAtlas:start -->
-**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [DMG herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip.sha256)
+**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [DMG herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip)
 <!-- release-status:HealthAtlas:end -->
 [GitHub](https://github.com/Schrotty74/HealthAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/healthatlas/)
 
@@ -100,7 +100,7 @@ Datenschutzorientierte lokale Auswertung von Apple-Health-Exporten unter macOS. 
 
 Lokale, rein lesende Apple-Silicon-Temperaturüberwachung für CPU, GPU, interne SSD und erkannte externe SSDs über die macOS-Menüleiste.<br>
 <!-- release-status:ThermalAtlas:start -->
-**Status:** Beta [v1.2.0-beta.7](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.2.0-beta.7) · Final [v1.3.0](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.3.0) · [DMG herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip) · [DMG-Prüfsumme](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg.sha256) · [ZIP-Prüfsumme](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip.sha256)
+**Status:** Beta [v1.2.0-beta.7](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.2.0-beta.7) · Final [v1.3.0](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.3.0) · [DMG herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip)
 <!-- release-status:ThermalAtlas:end -->
 [GitHub](https://github.com/Schrotty74/ThermalAtlas) · [Releases](https://github.com/Schrotty74/ThermalAtlas/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/thermalatlas/)
 
@@ -116,7 +116,7 @@ Eine Sammlung eigener, importierbarer animierter Pets für ChatGPT und Codex.  \
 
 Öffentliche Apple-Kurzbefehle mit Vorschaubildern, Datenschutzberichten, signierten Downloads, Prüfsummen und zweisprachiger Dokumentation.  \
 <!-- release-status:Shortcuts:start -->
-**Status:** Final [v1.2.4](https://github.com/Schrotty74/Shortcuts/releases/tag/v1.2.4) · [ZIP herunterladen](https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip) · [Prüfsummen](https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip.sha256)
+**Status:** Final [v1.2.4](https://github.com/Schrotty74/Shortcuts/releases/tag/v1.2.4) · [ZIP herunterladen](https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip)
 <!-- release-status:Shortcuts:end -->
 [Shortcut-Sammlung](https://github.com/Schrotty74/Shortcuts) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/shortcuts/)
 
@@ -125,7 +125,7 @@ Eine Sammlung eigener, importierbarer animierter Pets für ChatGPT und Codex.  \
 Native macOS-Menüleisten-App für `nzblnk:`-Links, Kategorieauswahl und die Übergabe an SABnzbd.
 
 <!-- release-status:NZBPort:start -->
-**Status:** Beta [v0.2.9](https://github.com/Schrotty74/NZBPort/releases/tag/v0.2.9) · Final [v1.0](https://github.com/Schrotty74/NZBPort/releases/tag/v1.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip) · [Prüfsummen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/SHA256SUMS-1.0.txt)
+**Status:** Beta [v0.2.9](https://github.com/Schrotty74/NZBPort/releases/tag/v0.2.9) · Final [v1.0](https://github.com/Schrotty74/NZBPort/releases/tag/v1.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip)
 <!-- release-status:NZBPort:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/nzbport/)
 
@@ -134,7 +134,7 @@ Native macOS-Menüleisten-App für `nzblnk:`-Links, Kategorieauswahl und die Üb
 Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
 
 <!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v0.1.0-beta.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-beta.4) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip) · [Prüfsummen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/SHA256SUMS.txt)
+**Status:** Beta [v0.1.0-beta.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-beta.4) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
 
@@ -143,7 +143,7 @@ Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt di
 macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webOS-Fernsehern und Enigma2-Receivern. Entstanden als Fork von webOS Dev Manager.
 
 <!-- release-status:TunerAtlas:start -->
-**Status:** Final [v1.99.26](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.26) · [DMG herunterladen](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg) · [Prüfsummen](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/SHA256SUMS.txt)
+**Status:** Final [v1.99.26](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.26) · [DMG herunterladen](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg)
 <!-- release-status:TunerAtlas:end -->
 
 [GitHub](https://github.com/Schrotty74/TunerAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/tuneratlas/)
