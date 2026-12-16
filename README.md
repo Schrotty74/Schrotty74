@@ -134,7 +134,7 @@ Native macOS menu bar app for `nzblnk:` links, category selection and SABnzbd su
 Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly over encrypted NNTP.
 
 <!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v0.1.0-beta.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-beta.4) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.4/NZBPort-Downloader-0.1.0-beta.4-arm64.zip)
+**Status:** Beta [v0.1.0-beta.5](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-beta.5) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-beta.5/NZBPort-Downloader-0.1.0-beta.5-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
 
