@@ -143,7 +143,7 @@ Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly 
 macOS app for managing apps, plugins, files, and SSH sessions on LG webOS TVs and Enigma2 receivers. A fork of webOS Dev Manager.
 
 <!-- release-status:TunerAtlas:start -->
-**Status:** Final [v1.99.26](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.26) · [Download DMG](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.26/TunerAtlas_1.99.26_arm64.dmg)
+**Status:** Final [v1.99.27](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.27) · [Download DMG](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.27/TunerAtlas_1.99.27_arm64.dmg)
 <!-- release-status:TunerAtlas:end -->
 
 [GitHub](https://github.com/Schrotty74/TunerAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/tuneratlas/)
