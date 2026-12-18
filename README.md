@@ -111,15 +111,6 @@ Public Apple Shortcuts with preview images, privacy reports, signed downloads, c
 <!-- release-status:Shortcuts:end -->
 [Shortcut collection](https://github.com/Schrotty74/Shortcuts) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/shortcuts/)
 
-### NZBPort
-
-Native macOS menu bar app for `nzblnk:` links, category selection and SABnzbd submissions.
-
-<!-- release-status:NZBPort:start -->
-**Status:** Beta [v0.2.9](https://github.com/Schrotty74/NZBPort/releases/tag/v0.2.9) · Final [v1.0](https://github.com/Schrotty74/NZBPort/releases/tag/v1.0) · [Download DMG](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip)
-<!-- release-status:NZBPort:end -->
-[GitHub](https://github.com/Schrotty74/NZBPort) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/nzbport/)
-
 ### NZBPort Downloader
 
 Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly over encrypted NNTP.
