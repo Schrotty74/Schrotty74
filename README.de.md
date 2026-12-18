@@ -148,6 +148,15 @@ macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webO
 
 [GitHub](https://github.com/Schrotty74/TunerAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/tuneratlas/)
 
+### TaktAtlas
+
+3D-Schreibtischuhr für macOS mit zwei Zifferblättern, optionaler Datumsanzeige und Wecker. Die Beta ist für Macs mit Apple Silicon.
+
+<!-- release-status:TaktAtlas:start -->
+**Status:** Beta [v0.1.0-beta.1](https://github.com/Schrotty74/TaktAtlas/releases/tag/v0.1.0-beta.1) · [DMG herunterladen](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.zip)
+<!-- release-status:TaktAtlas:end -->
+[GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases)
+
 ### Enigma-Plugins
 
 Sammlung von Enigma2-Plugins für ARM-Receiver.
