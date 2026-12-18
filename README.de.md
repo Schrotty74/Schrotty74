@@ -12,7 +12,6 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 [![e2Atlas stars](https://img.shields.io/github/stars/Schrotty74/e2Atlas?label=e2Atlas%20stars&style=flat)](https://github.com/Schrotty74/e2Atlas/stargazers)
 [![AppAtlas stars](https://img.shields.io/github/stars/Schrotty74/AppAtlas?label=AppAtlas%20stars&style=flat)](https://github.com/Schrotty74/AppAtlas/stargazers)
 [![FileAtlas stars](https://img.shields.io/github/stars/Schrotty74/FileAtlas?label=FileAtlas%20stars&style=flat)](https://github.com/Schrotty74/FileAtlas/stargazers)
-[![CodexVault stars](https://img.shields.io/github/stars/Schrotty74/CodexVault?label=CodexVault%20stars&style=flat)](https://github.com/Schrotty74/CodexVault/stargazers)
 [![CalcBoy stars](https://img.shields.io/github/stars/Schrotty74/CalcBoy?label=CalcBoy%20stars&style=flat)](https://github.com/Schrotty74/CalcBoy/stargazers)
 [![BudgetAtlas stars](https://img.shields.io/github/stars/Schrotty74/BudgetAtlas?label=BudgetAtlas%20stars&style=flat)](https://github.com/Schrotty74/BudgetAtlas/stargazers)
 [![Skybreak stars](https://img.shields.io/github/stars/Schrotty74/Skybreak-Protocol?label=Skybreak%20stars&style=flat)](https://github.com/Schrotty74/Skybreak-Protocol/stargazers)
@@ -47,14 +46,6 @@ Lokale Dateien und Backups unter macOS indizieren, vergleichen und verwalten.  \
 **Status:** Beta [v1.11.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.zip)
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/fileatlas/)
-
-### CodexVault
-
-Geprüfte lokale Backups von Codex-Daten und ausgewählten Projektordnern unter macOS erstellen.  \
-<!-- release-status:CodexVault:start -->
-**Status:** Beta [v1.0.0-beta.4](https://github.com/Schrotty74/CodexVault/releases/tag/v1.0.0-beta.4) · Final [v1.0.0](https://github.com/Schrotty74/CodexVault/releases/tag/v1.0.0) · [DMG herunterladen](https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/CodexVault/releases/download/v1.0.0/CodexVault-1.0.zip)
-<!-- release-status:CodexVault:end -->
-[GitHub](https://github.com/Schrotty74/CodexVault) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/codexvault/)
 
 ### CALC BOY
 
