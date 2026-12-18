@@ -111,15 +111,6 @@ Eine Sammlung eigener, importierbarer animierter Pets für ChatGPT und Codex.  \
 <!-- release-status:Shortcuts:end -->
 [Shortcut-Sammlung](https://github.com/Schrotty74/Shortcuts) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/shortcuts/)
 
-### NZBPort
-
-Native macOS-Menüleisten-App für `nzblnk:`-Links, Kategorieauswahl und die Übergabe an SABnzbd.
-
-<!-- release-status:NZBPort:start -->
-**Status:** Beta [v0.2.9](https://github.com/Schrotty74/NZBPort/releases/tag/v0.2.9) · Final [v1.0](https://github.com/Schrotty74/NZBPort/releases/tag/v1.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort/releases/download/v1.0/NZBPort-1.0-arm64.zip)
-<!-- release-status:NZBPort:end -->
-[GitHub](https://github.com/Schrotty74/NZBPort) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/nzbport/)
-
 ### NZBPort Downloader
 
 Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
