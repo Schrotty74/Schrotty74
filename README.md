@@ -139,6 +139,15 @@ macOS app for managing apps, plugins, files, and SSH sessions on LG webOS TVs an
 <!-- release-status:TaktAtlas:end -->
 [GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases)
 
+### Agent Restore
+
+Local backups for Codex, Google Antigravity, Claude and MCP servers on Mac.
+
+<!-- release-status:agent-restore:start -->
+**Status:** Beta [v1.3-beta.3](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.3) · Final [v1.2](https://github.com/Schrotty74/agent-restore/releases/tag/v1.2) · [Download DMG](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.3/Agent-Restore-1.3-beta.3-macOS-arm64.zip)
+<!-- release-status:agent-restore:end -->
+[GitHub](https://github.com/Schrotty74/agent-restore) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/agent-restore/)
+
 ### Enigma-Plugins
 
 Collection of Enigma2 plugins for ARM receivers.
