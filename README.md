@@ -118,7 +118,7 @@ Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly 
 <!-- release-status:NZBPort-Downloader:start -->
 **Status:** Beta [v0.1.0-rc.1](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-rc.1) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.1/NZBPort-Downloader-0.1.0-rc.1-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.1/NZBPort-Downloader-0.1.0-rc.1-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
-[GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases)
+[GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/nzbport-downloader/)
 
 ### TunerAtlas
 
@@ -137,7 +137,7 @@ macOS app for managing apps, plugins, files, and SSH sessions on LG webOS TVs an
 <!-- release-status:TaktAtlas:start -->
 **Status:** Beta [v0.1.0-beta.1](https://github.com/Schrotty74/TaktAtlas/releases/tag/v0.1.0-beta.1) · [Download DMG](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.zip)
 <!-- release-status:TaktAtlas:end -->
-[GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases)
+[GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/taktatlas/)
 
 ### Agent Restore
 
@@ -155,7 +155,7 @@ Collection of Enigma2 plugins for ARM receivers.
 <!-- release-status:Enigma-Plugins:start -->
 **Status:** Collection
 <!-- release-status:Enigma-Plugins:end -->
-[GitHub](https://github.com/Schrotty74/Enigma-Plugins)
+[GitHub](https://github.com/Schrotty74/Enigma-Plugins) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/enigma-plugins/)
 
 ### LG-G5-Apps
 
@@ -164,7 +164,7 @@ Collection of homebrew apps for LG TVs running webOS.
 <!-- release-status:LG-G5-Apps:start -->
 **Status:** Collection
 <!-- release-status:LG-G5-Apps:end -->
-[GitHub](https://github.com/Schrotty74/LG-G5-Apps)
+[GitHub](https://github.com/Schrotty74/LG-G5-Apps) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/lg-g5-apps/)
 
 ## Repo activity
 
