@@ -1,1 +1,9 @@
 .DS_Store
+
+# Secrets & certificates
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
