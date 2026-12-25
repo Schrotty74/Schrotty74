@@ -144,7 +144,7 @@ macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webO
 Lokale Backups für Codex, Google Antigravity, Claude und MCP-Server auf dem Mac.
 
 <!-- release-status:agent-restore:start -->
-**Status:** Beta [v1.3-beta.5](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.5) · Final [v1.2](https://github.com/Schrotty74/agent-restore/releases/tag/v1.2) · [DMG herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.5/Agent-Restore-1.3-beta.5-macOS-arm64.zip)
+**Status:** Beta [v1.3-beta.7](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.7) · Final [v1.2](https://github.com/Schrotty74/agent-restore/releases/tag/v1.2) · [DMG herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.zip)
 <!-- release-status:agent-restore:end -->
 [GitHub](https://github.com/Schrotty74/agent-restore) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/agent-restore/)
 
