@@ -116,7 +116,7 @@ Eine Sammlung eigener, importierbarer animierter Pets für ChatGPT und Codex.  \
 Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
 
 <!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v0.1.0-rc.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-rc.4) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.0.0/NZBPort-Downloader-1.0.0-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.0.0/NZBPort-Downloader-1.0.0-arm64.zip)
+**Status:** Beta [v1.1.0-beta.1](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.1.0-beta.1) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.1/NZBPort-Downloader-1.1.0-beta.1-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.1/NZBPort-Downloader-1.1.0-beta.1-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/nzbport-downloader/)
 
@@ -144,7 +144,7 @@ macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webO
 Lokale Backups für Codex, Google Antigravity, Claude und MCP-Server auf dem Mac.
 
 <!-- release-status:agent-restore:start -->
-**Status:** Beta [v1.3-beta.7](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.7) · Final [v1.2](https://github.com/Schrotty74/agent-restore/releases/tag/v1.2) · [DMG herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3-beta.7/Agent-Restore-1.3-beta.7-macOS-arm64.zip)
+**Status:** Beta [v1.3-beta.7](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.7) · Final [v1.3](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3) · [DMG herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3/Agent-Restore-1.3-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3/Agent-Restore-1.3-macOS-arm64.zip)
 <!-- release-status:agent-restore:end -->
 [GitHub](https://github.com/Schrotty74/agent-restore) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/agent-restore/)
 
