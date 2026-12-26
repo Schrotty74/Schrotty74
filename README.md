@@ -116,7 +116,7 @@ Public Apple Shortcuts with preview images, privacy reports, signed downloads, c
 Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly over encrypted NNTP.
 
 <!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v0.1.0-rc.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-rc.4) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.4/NZBPort-Downloader-0.1.0-rc.4-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v0.1.0-rc.4/NZBPort-Downloader-0.1.0-rc.4-arm64.zip)
+**Status:** Beta [v0.1.0-rc.4](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v0.1.0-rc.4) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.0.0/NZBPort-Downloader-1.0.0-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.0.0/NZBPort-Downloader-1.0.0-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/nzbport-downloader/)
 
