@@ -14,6 +14,7 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 [![FileAtlas stars](https://img.shields.io/github/stars/Schrotty74/FileAtlas?label=FileAtlas%20stars&style=flat)](https://github.com/Schrotty74/FileAtlas/stargazers)
 [![BudgetAtlas stars](https://img.shields.io/github/stars/Schrotty74/BudgetAtlas?label=BudgetAtlas%20stars&style=flat)](https://github.com/Schrotty74/BudgetAtlas/stargazers)
 [![Skybreak stars](https://img.shields.io/github/stars/Schrotty74/Skybreak-Protocol?label=Skybreak%20stars&style=flat)](https://github.com/Schrotty74/Skybreak-Protocol/stargazers)
+[![Funkenfuchs stars](https://img.shields.io/github/stars/Schrotty74/FunkenFuchs?label=Funkenfuchs%20stars&style=flat)](https://github.com/Schrotty74/FunkenFuchs/stargazers)
 [![UroBilanz stars](https://img.shields.io/github/stars/Schrotty74/UroBilanz?label=UroBilanz%20stars&style=flat)](https://github.com/Schrotty74/UroBilanz/stargazers)
 [![HealthAtlas stars](https://img.shields.io/github/stars/Schrotty74/HealthAtlas?label=HealthAtlas%20stars&style=flat)](https://github.com/Schrotty74/HealthAtlas/stargazers)
 [![chatgpt-pets stars](https://img.shields.io/github/stars/Schrotty74/chatgpt-pets?label=chatgpt--pets%20stars&style=flat)](https://github.com/Schrotty74/chatgpt-pets/stargazers)
@@ -61,6 +62,14 @@ Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eis
 **Status:** Beta [v1.0.1-beta.8](https://github.com/Schrotty74/Skybreak-Protocol/releases/tag/v1.0.1-beta.8) · Final [v1.1.0](https://github.com/Schrotty74/Skybreak-Protocol/releases/tag/v1.1.0) · [ZIP herunterladen](https://github.com/Schrotty74/Skybreak-Protocol/releases/download/v1.1.0/Skybreak-Protocol-1.1.0-offline.zip)
 <!-- release-status:Skybreak-Protocol:end -->
 [Spiel starten](https://schrotty74.github.io/Skybreak-Protocol/) · [GitHub](https://github.com/Schrotty74/Skybreak-Protocol) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/skybreak-protocol/)
+
+### Funkenfuchs
+
+Browser-Jump’n’Run mit zehn Welten, Schatzkammern und zwei Endgegnern.<br>
+<!-- release-status:FunkenFuchs:start -->
+**Status:** Final [v1.1.1](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.1.1) · [ZIP herunterladen](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.1.1/Funkenfuchs-offline-v1.1.1.zip)
+<!-- release-status:FunkenFuchs:end -->
+[Spiel starten](https://schrotty74.github.io/FunkenFuchs/) · [GitHub](https://github.com/Schrotty74/FunkenFuchs) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/funkenfuchs/)
 
 ### UroBilanz
 
