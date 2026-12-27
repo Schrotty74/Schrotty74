@@ -12,7 +12,6 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 [![e2Atlas stars](https://img.shields.io/github/stars/Schrotty74/e2Atlas?label=e2Atlas%20stars&style=flat)](https://github.com/Schrotty74/e2Atlas/stargazers)
 [![AppAtlas stars](https://img.shields.io/github/stars/Schrotty74/AppAtlas?label=AppAtlas%20stars&style=flat)](https://github.com/Schrotty74/AppAtlas/stargazers)
 [![FileAtlas stars](https://img.shields.io/github/stars/Schrotty74/FileAtlas?label=FileAtlas%20stars&style=flat)](https://github.com/Schrotty74/FileAtlas/stargazers)
-[![CalcBoy stars](https://img.shields.io/github/stars/Schrotty74/CalcBoy?label=CalcBoy%20stars&style=flat)](https://github.com/Schrotty74/CalcBoy/stargazers)
 [![BudgetAtlas stars](https://img.shields.io/github/stars/Schrotty74/BudgetAtlas?label=BudgetAtlas%20stars&style=flat)](https://github.com/Schrotty74/BudgetAtlas/stargazers)
 [![Skybreak stars](https://img.shields.io/github/stars/Schrotty74/Skybreak-Protocol?label=Skybreak%20stars&style=flat)](https://github.com/Schrotty74/Skybreak-Protocol/stargazers)
 [![UroBilanz stars](https://img.shields.io/github/stars/Schrotty74/UroBilanz?label=UroBilanz%20stars&style=flat)](https://github.com/Schrotty74/UroBilanz/stargazers)
@@ -46,14 +45,6 @@ Lokale Dateien und Backups unter macOS indizieren, vergleichen und verwalten.  \
 **Status:** Beta [v1.11.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.zip)
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/fileatlas/)
-
-### CALC BOY
-
-Offline-Taschenrechner-PWA im Retro-Stil.  \
-<!-- release-status:CalcBoy:start -->
-**Status:** Final [v3.1.0](https://github.com/Schrotty74/CalcBoy/releases/tag/v3.1.0) · [ZIP herunterladen](https://github.com/Schrotty74/CalcBoy/releases/download/v3.1.0/CALC-BOY-Offline-3.1.0.zip)
-<!-- release-status:CalcBoy:end -->
-[App öffnen](https://schrotty74.github.io/CalcBoy/) · [GitHub](https://github.com/Schrotty74/CalcBoy) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/calcboy/)
 
 ### BudgetAtlas
 

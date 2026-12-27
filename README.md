@@ -12,7 +12,6 @@ Privacy-focused macOS apps and offline-first web projects.
 [![e2Atlas stars](https://img.shields.io/github/stars/Schrotty74/e2Atlas?label=e2Atlas%20stars&style=flat)](https://github.com/Schrotty74/e2Atlas/stargazers)
 [![AppAtlas stars](https://img.shields.io/github/stars/Schrotty74/AppAtlas?label=AppAtlas%20stars&style=flat)](https://github.com/Schrotty74/AppAtlas/stargazers)
 [![FileAtlas stars](https://img.shields.io/github/stars/Schrotty74/FileAtlas?label=FileAtlas%20stars&style=flat)](https://github.com/Schrotty74/FileAtlas/stargazers)
-[![CalcBoy stars](https://img.shields.io/github/stars/Schrotty74/CalcBoy?label=CalcBoy%20stars&style=flat)](https://github.com/Schrotty74/CalcBoy/stargazers)
 [![BudgetAtlas stars](https://img.shields.io/github/stars/Schrotty74/BudgetAtlas?label=BudgetAtlas%20stars&style=flat)](https://github.com/Schrotty74/BudgetAtlas/stargazers)
 [![Skybreak stars](https://img.shields.io/github/stars/Schrotty74/Skybreak-Protocol?label=Skybreak%20stars&style=flat)](https://github.com/Schrotty74/Skybreak-Protocol/stargazers)
 [![UroBilanz stars](https://img.shields.io/github/stars/Schrotty74/UroBilanz?label=UroBilanz%20stars&style=flat)](https://github.com/Schrotty74/UroBilanz/stargazers)
