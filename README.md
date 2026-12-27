@@ -47,14 +47,6 @@ Index, compare and manage local files and backups on macOS.  \
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/fileatlas/)
 
-### CALC BOY
-
-Retro-styled offline calculator PWA.  \
-<!-- release-status:CalcBoy:start -->
-**Status:** Final [v3.1.0](https://github.com/Schrotty74/CalcBoy/releases/tag/v3.1.0) · [Download ZIP](https://github.com/Schrotty74/CalcBoy/releases/download/v3.1.0/CALC-BOY-Offline-3.1.0.zip)
-<!-- release-status:CalcBoy:end -->
-[Open app](https://schrotty74.github.io/CalcBoy/) · [GitHub](https://github.com/Schrotty74/CalcBoy) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/calcboy/)
-
 ### BudgetAtlas
 
 Local, responsive budget PWA with offline support, Excel/PDF/PNG exports and browser-only data storage.  \
