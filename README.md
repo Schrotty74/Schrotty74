@@ -67,7 +67,7 @@ Vertical cyberpunk arcade game with fourteen levels, an upgradeable robot ice pi
 
 A browser platformer with ten worlds, treasure chambers and two boss fights.<br>
 <!-- release-status:FunkenFuchs:start -->
-**Status:** Final [v1.1.1](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.1.1) · [Download ZIP](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.1.1/Funkenfuchs-offline-v1.1.1.zip)
+**Status:** Final [v1.2.0](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.2.0) · [Download ZIP](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.2.0/Funkenfuchs-offline-v1.2.0.zip)
 <!-- release-status:FunkenFuchs:end -->
 [Play game](https://schrotty74.github.io/FunkenFuchs/) · [GitHub](https://github.com/Schrotty74/FunkenFuchs) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/funkenfuchs/)
 
