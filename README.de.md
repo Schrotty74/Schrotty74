@@ -67,7 +67,7 @@ Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eis
 
 Browser-Jump’n’Run mit zehn Welten, Schatzkammern und zwei Endgegnern.<br>
 <!-- release-status:FunkenFuchs:start -->
-**Status:** Final [v1.1.1](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.1.1) · [ZIP herunterladen](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.1.1/Funkenfuchs-offline-v1.1.1.zip)
+**Status:** Final [v1.2.0](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.2.0) · [ZIP herunterladen](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.2.0/Funkenfuchs-offline-v1.2.0.zip)
 <!-- release-status:FunkenFuchs:end -->
 [Spiel starten](https://schrotty74.github.io/FunkenFuchs/) · [GitHub](https://github.com/Schrotty74/FunkenFuchs) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/funkenfuchs/)
 
