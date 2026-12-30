@@ -43,7 +43,7 @@ Lokale App-Sammlungen, Metadaten und Lizenzinformationen organisieren.  \
 
 Lokale Dateien und Backups unter macOS indizieren, vergleichen und verwalten.  \
 <!-- release-status:FileAtlas:start -->
-**Status:** Beta [v1.11.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.11.0/FileAtlas.zip)
+**Status:** Beta [v1.12.0-beta.2](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.12.0-beta.2) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.2/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.2/FileAtlas.zip)
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/de/apps/fileatlas/)
 
