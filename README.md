@@ -43,7 +43,7 @@ Organise local app collections, metadata and licence information.  \
 
 Index, compare and manage local files and backups on macOS.  \
 <!-- release-status:FileAtlas:start -->
-**Status:** Beta [v1.12.0-beta.2](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.12.0-beta.2) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [Download DMG](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.2/FileAtlas.dmg) · [Download ZIP](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.2/FileAtlas.zip)
+**Status:** Beta [v1.12.0-beta.3](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.12.0-beta.3) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [Download DMG](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.3/FileAtlas.dmg) · [Download ZIP](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.3/FileAtlas.zip)
 <!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/fileatlas/)
 
@@ -116,7 +116,7 @@ Public Apple Shortcuts with preview images, privacy reports, signed downloads, c
 Standalone Usenet and NZB downloader for Apple Silicon Macs. Downloads directly over encrypted NNTP.
 
 <!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v1.1.0-beta.1](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.1.0-beta.1) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.1/NZBPort-Downloader-1.1.0-beta.1-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.1/NZBPort-Downloader-1.1.0-beta.1-arm64.zip)
+**Status:** Beta [v1.1.0-beta.2](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.1.0-beta.2) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [Download DMG](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.2/NZBPort-Downloader-1.1.0-beta.2-arm64.dmg) · [Download ZIP](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.2/NZBPort-Downloader-1.1.0-beta.2-arm64.zip)
 <!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases) · [Portfolio](https://schrotty74.github.io/Portfolio/apps/nzbport-downloader/)
 
