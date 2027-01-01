@@ -25,107 +25,67 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 ### e2Atlas
 
 Enigma-Player für Mac.  \
-<!-- release-status:e2Atlas:start -->
-**Status:** Beta [v0.5.0-beta](https://github.com/Schrotty74/e2Atlas/releases/tag/v0.5.0-beta) · Final [v1.0.0-final](https://github.com/Schrotty74/e2Atlas/releases/tag/v1.0.0-final) · [DMG herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/e2Atlas/releases/download/v1.0.0-final/e2Atlas-1.0.0-final-macos-arm64.zip)
-<!-- release-status:e2Atlas:end -->
 [GitHub](https://github.com/Schrotty74/e2Atlas) · [Homepage](https://schrotty74.github.io/apps/e2atlas/)
 
 ### AppAtlas
 
 Lokale App-Sammlungen, Metadaten und Lizenzinformationen organisieren.  \
-<!-- release-status:AppAtlas:start -->
-**Status:** Beta [v1.2.2-beta.1](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.2-beta.1) · Final [v1.2.3](https://github.com/Schrotty74/AppAtlas/releases/tag/v1.2.3) · [DMG herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/AppAtlas/releases/download/v1.2.3/AppAtlas-1.2.3-macos.zip)
-<!-- release-status:AppAtlas:end -->
 [GitHub](https://github.com/Schrotty74/AppAtlas) · [Homepage](https://schrotty74.github.io/apps/appatlas/)
 
 ### FileAtlas
 
 Lokale Dateien und Backups unter macOS indizieren, vergleichen und verwalten.  \
-<!-- release-status:FileAtlas:start -->
-**Status:** Beta [v1.12.0-beta.4](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.12.0-beta.4) · Final [v1.11.0](https://github.com/Schrotty74/FileAtlas/releases/tag/v1.11.0) · [DMG herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.4/FileAtlas.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/FileAtlas/releases/download/v1.12.0-beta.4/FileAtlas.zip)
-<!-- release-status:FileAtlas:end -->
 [GitHub](https://github.com/Schrotty74/FileAtlas) · [Homepage](https://schrotty74.github.io/apps/fileatlas/)
 
 ### BudgetAtlas
 
 Lokale, responsive Budget-PWA mit Offline-Unterstützung, Excel-/PDF-/PNG-Exporten und ausschließlich lokaler Datenspeicherung im Browser.  \
-<!-- release-status:BudgetAtlas:start -->
-**Status:** Entwicklung
-<!-- release-status:BudgetAtlas:end -->
 [App öffnen](https://schrotty74.github.io/BudgetAtlas/) · [GitHub](https://github.com/Schrotty74/BudgetAtlas) · [Homepage](https://schrotty74.github.io/apps/budgetatlas/)
 
 ### Skybreak Protocol
 
 Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eispickel, adaptiver Grafik bis 4K und eigenem Techno-Soundtrack.<br>
-<!-- release-status:Skybreak-Protocol:start -->
-**Status:** Beta [v1.0.1-beta.8](https://github.com/Schrotty74/Skybreak-Protocol/releases/tag/v1.0.1-beta.8) · Final [v1.1.0](https://github.com/Schrotty74/Skybreak-Protocol/releases/tag/v1.1.0) · [ZIP herunterladen](https://github.com/Schrotty74/Skybreak-Protocol/releases/download/v1.1.0/Skybreak-Protocol-1.1.0-offline.zip)
-<!-- release-status:Skybreak-Protocol:end -->
 [Spiel starten](https://schrotty74.github.io/Skybreak-Protocol/) · [GitHub](https://github.com/Schrotty74/Skybreak-Protocol) · [Homepage](https://schrotty74.github.io/apps/skybreak-protocol/)
 
 ### Funkenfuchs
 
 Browser-Jump’n’Run mit 20 Welten, Schatzkammern und einem eigenen Endgegner pro Level.<br>
-<!-- release-status:FunkenFuchs:start -->
-**Status:** Final [v1.2.0](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.2.0) · [ZIP herunterladen](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.2.0/Funkenfuchs-offline-v1.2.0.zip)
-<!-- release-status:FunkenFuchs:end -->
 [Spiel starten](https://schrotty74.github.io/FunkenFuchs/) · [GitHub](https://github.com/Schrotty74/FunkenFuchs) · [Homepage](https://schrotty74.github.io/apps/funkenfuchs/)
 
 ### UroBilanz
 
 Lokale Protokollierung und Auswertung von Urin- und Flüssigkeitsdaten.  \
-<!-- release-status:UroBilanz:start -->
-**Status:** Beta [v1.7.4-beta.2](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4-beta.2) · Final [v1.7.4](https://github.com/Schrotty74/UroBilanz/releases/tag/v1.7.4) · [DMG herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/UroBilanz/releases/download/v1.7.4/UroBilanz-macOS-Swift-v1.7.4.zip)
-<!-- release-status:UroBilanz:end -->
 [GitHub](https://github.com/Schrotty74/UroBilanz) · [Homepage](https://schrotty74.github.io/apps/urobilanz/)
 
 ### HealthAtlas
 
 Datenschutzorientierte lokale Auswertung von Apple-Health-Exporten unter macOS.  \
-<!-- release-status:HealthAtlas:start -->
-**Status:** Beta [v2.1.0-beta](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.1.0-beta) · Final [v2.0.0](https://github.com/Schrotty74/HealthAtlas/releases/tag/v2.0.0) · [DMG herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/HealthAtlas/releases/download/v2.1.0-beta/HealthAtlas-Beta-2.1.0-macos.zip)
-<!-- release-status:HealthAtlas:end -->
 [GitHub](https://github.com/Schrotty74/HealthAtlas) · [Homepage](https://schrotty74.github.io/apps/healthatlas/)
 
 ### ThermalAtlas
 
 Lokale, rein lesende Apple-Silicon-Temperaturüberwachung für CPU, GPU, interne SSD und erkannte externe SSDs über die macOS-Menüleiste.<br>
-<!-- release-status:ThermalAtlas:start -->
-**Status:** Beta [v1.2.0-beta.7](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.2.0-beta.7) · Final [v1.3.0](https://github.com/Schrotty74/ThermalAtlas/releases/tag/v1.3.0) · [DMG herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/ThermalAtlas/releases/download/v1.3.0/ThermalAtlas-1.3.0-macos.zip)
-<!-- release-status:ThermalAtlas:end -->
 [GitHub](https://github.com/Schrotty74/ThermalAtlas) · [Releases](https://github.com/Schrotty74/ThermalAtlas/releases) · [Homepage](https://schrotty74.github.io/apps/thermalatlas/)
 
 ### ChatGPT Pets
 
 Eine Sammlung eigener, importierbarer animierter Pets für ChatGPT und Codex.  \
-<!-- release-status:chatgpt-pets:start -->
-**Status:** Entwicklung
-<!-- release-status:chatgpt-pets:end -->
 [GitHub](https://github.com/Schrotty74/chatgpt-pets) · [Homepage](https://schrotty74.github.io/apps/chatgpt-pets/)
 
 ### Shortcuts
 
 Öffentliche Apple-Kurzbefehle mit Vorschaubildern, Datenschutzberichten, signierten Downloads, Prüfsummen und zweisprachiger Dokumentation.  \
-<!-- release-status:Shortcuts:start -->
-**Status:** Final [v1.2.4](https://github.com/Schrotty74/Shortcuts/releases/tag/v1.2.4) · [ZIP herunterladen](https://github.com/Schrotty74/Shortcuts/releases/download/v1.2.4/weather-for-city-1.2.4.zip)
-<!-- release-status:Shortcuts:end -->
 [Shortcut-Sammlung](https://github.com/Schrotty74/Shortcuts) · [Homepage](https://schrotty74.github.io/apps/shortcuts/)
 
 ### NZBPort Downloader
 
 Eigenständiger Usenet- und NZB-Downloader für Macs mit Apple Silicon. Lädt direkt über verschlüsseltes NNTP herunter.
 
-<!-- release-status:NZBPort-Downloader:start -->
-**Status:** Beta [v1.1.0-beta.2](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.1.0-beta.2) · Final [v1.0.0](https://github.com/Schrotty74/NZBPort-Downloader/releases/tag/v1.0.0) · [DMG herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.2/NZBPort-Downloader-1.1.0-beta.2-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/NZBPort-Downloader/releases/download/v1.1.0-beta.2/NZBPort-Downloader-1.1.0-beta.2-arm64.zip)
-<!-- release-status:NZBPort-Downloader:end -->
 [GitHub](https://github.com/Schrotty74/NZBPort-Downloader) · [Releases](https://github.com/Schrotty74/NZBPort-Downloader/releases) · [Homepage](https://schrotty74.github.io/apps/nzbport-downloader/)
 
 ### TunerAtlas
 
 macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webOS-Fernsehern und Enigma2-Receivern. Entstanden als Fork von webOS Dev Manager.
-
-<!-- release-status:TunerAtlas:start -->
-**Status:** Final [v1.99.28](https://github.com/Schrotty74/TunerAtlas/releases/tag/v1.99.28) · [DMG herunterladen](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/TunerAtlas_1.99.28_arm64.dmg) · [Homebrew Catalog Browser Mod (TV-IPK)](https://github.com/Schrotty74/TunerAtlas/releases/download/v1.99.28/Homebrew-Channel_0.8.0_Catalog-Browser-Mod-1.2.1_all.ipk)
-<!-- release-status:TunerAtlas:end -->
 
 [GitHub](https://github.com/Schrotty74/TunerAtlas) · [Homepage](https://schrotty74.github.io/apps/tuneratlas/)
 
@@ -133,36 +93,24 @@ macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webO
 
 3D-Schreibtischuhr für macOS mit zwei Zifferblättern, optionaler Datumsanzeige und Wecker. Die Beta ist für Macs mit Apple Silicon.
 
-<!-- release-status:TaktAtlas:start -->
-**Status:** Beta [v0.1.0-beta.1](https://github.com/Schrotty74/TaktAtlas/releases/tag/v0.1.0-beta.1) · [DMG herunterladen](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/TaktAtlas/releases/download/v0.1.0-beta.1/TaktAtlas-0.1.0-beta.1-macOS-arm64.zip)
-<!-- release-status:TaktAtlas:end -->
 [GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases) · [Homepage](https://schrotty74.github.io/apps/taktatlas/)
 
 ### Agent Restore
 
 Lokale Backups für Codex, Google Antigravity, Claude und MCP-Server auf dem Mac.
 
-<!-- release-status:agent-restore:start -->
-**Status:** Beta [v1.3-beta.7](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3-beta.7) · Final [v1.3](https://github.com/Schrotty74/agent-restore/releases/tag/v1.3) · [DMG herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3/Agent-Restore-1.3-macOS-arm64.dmg) · [ZIP herunterladen](https://github.com/Schrotty74/agent-restore/releases/download/v1.3/Agent-Restore-1.3-macOS-arm64.zip)
-<!-- release-status:agent-restore:end -->
 [GitHub](https://github.com/Schrotty74/agent-restore) · [Homepage](https://schrotty74.github.io/apps/agent-restore/)
 
 ### Enigma-Plugins
 
 Sammlung von Enigma2-Plugins für ARM-Receiver.
 
-<!-- release-status:Enigma-Plugins:start -->
-**Status:** Sammlung
-<!-- release-status:Enigma-Plugins:end -->
 [GitHub](https://github.com/Schrotty74/Enigma-Plugins) · [Homepage](https://schrotty74.github.io/apps/enigma-plugins/)
 
 ### LG-G5-Apps
 
 Sammlung von Homebrew-Apps für LG-Fernseher mit webOS.
 
-<!-- release-status:LG-G5-Apps:start -->
-**Status:** Sammlung
-<!-- release-status:LG-G5-Apps:end -->
 [GitHub](https://github.com/Schrotty74/LG-G5-Apps) · [Homepage](https://schrotty74.github.io/apps/lg-g5-apps/)
 
 ## Repo activity
