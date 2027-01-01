@@ -19,7 +19,6 @@ Datenschutzorientierte macOS-Apps und Offline-first-Webprojekte.
 [![HealthAtlas stars](https://img.shields.io/github/stars/Schrotty74/HealthAtlas?label=HealthAtlas%20stars&style=flat)](https://github.com/Schrotty74/HealthAtlas/stargazers)
 [![chatgpt-pets stars](https://img.shields.io/github/stars/Schrotty74/chatgpt-pets?label=chatgpt--pets%20stars&style=flat)](https://github.com/Schrotty74/chatgpt-pets/stargazers)
 [![Shortcuts stars](https://img.shields.io/github/stars/Schrotty74/Shortcuts?label=Shortcuts%20stars&style=flat)](https://github.com/Schrotty74/Shortcuts/stargazers)
-[![Portfolio stars](https://img.shields.io/github/stars/Schrotty74/Portfolio?label=Portfolio%20stars&style=flat)](https://github.com/Schrotty74/Portfolio/stargazers)
 
 ## Ausgewählte Projekte
 
