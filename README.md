@@ -65,7 +65,7 @@ Vertical cyberpunk arcade game with fourteen levels, an upgradeable robot ice pi
 
 ### Funkenfuchs
 
-A browser platformer with ten worlds, treasure chambers and two boss fights.<br>
+A browser platformer with 20 worlds, treasure chambers and a different boss in each level.<br>
 <!-- release-status:FunkenFuchs:start -->
 **Status:** Final [v1.2.0](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.2.0) · [Download ZIP](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.2.0/Funkenfuchs-offline-v1.2.0.zip)
 <!-- release-status:FunkenFuchs:end -->

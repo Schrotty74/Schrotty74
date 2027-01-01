@@ -65,7 +65,7 @@ Vertikales Cyberpunk-Arcade-Spiel mit vierzehn Leveln, aufrüstbarem Roboter-Eis
 
 ### Funkenfuchs
 
-Browser-Jump’n’Run mit zehn Welten, Schatzkammern und zwei Endgegnern.<br>
+Browser-Jump’n’Run mit 20 Welten, Schatzkammern und einem eigenen Endgegner pro Level.<br>
 <!-- release-status:FunkenFuchs:start -->
 **Status:** Final [v1.2.0](https://github.com/Schrotty74/FunkenFuchs/releases/tag/v1.2.0) · [ZIP herunterladen](https://github.com/Schrotty74/FunkenFuchs/releases/download/v1.2.0/Funkenfuchs-offline-v1.2.0.zip)
 <!-- release-status:FunkenFuchs:end -->
