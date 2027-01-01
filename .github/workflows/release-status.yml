@@ -1,0 +1,27 @@
+name: Update release status
+
+on:
+  schedule:
+    - cron: "7 5,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read releases and update both README files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/release-status.mjs
+      - name: Save changes
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "ShelbyGT"
+          git config user.email "25227541+Schrotty74@users.noreply.github.com"
+          git commit -am "Update release status"
+          git pull --rebase origin main
+          git push
