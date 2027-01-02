@@ -91,7 +91,7 @@ macOS-App zum Verwalten von Apps, Plugins, Dateien und SSH-Sitzungen auf LG-webO
 
 ### TaktAtlas
 
-3D-Schreibtischuhr für macOS mit zwei Zifferblättern, optionaler Datumsanzeige und Wecker. Die Beta ist für Macs mit Apple Silicon.
+3D-Schreibtischuhr für macOS mit vier Zifferblättern, optionaler Datumsanzeige und Wecker. Die Beta ist für Macs mit Apple Silicon.
 
 [GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases) · [Homepage](https://schrotty74.github.io/apps/taktatlas/)
 

@@ -91,7 +91,7 @@ macOS app for managing apps, plugins, files, and SSH sessions on LG webOS TVs an
 
 ### TaktAtlas
 
-3D desktop clock for macOS with two clock faces, an optional date display, and an alarm. The beta is for Apple Silicon Macs.
+3D desktop clock for macOS with four clock faces, an optional date display, and an alarm. The beta is for Apple Silicon Macs.
 
 [GitHub](https://github.com/Schrotty74/TaktAtlas) · [Releases](https://github.com/Schrotty74/TaktAtlas/releases) · [Homepage](https://schrotty74.github.io/apps/en/taktatlas/)
 
